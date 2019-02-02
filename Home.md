@@ -1,1 +1,1 @@
-Welcome to the Threat-Intel-Reads wiki!
+Welcome to the Threat Intel Reads page! 
